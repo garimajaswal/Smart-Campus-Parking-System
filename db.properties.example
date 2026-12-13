@@ -1,0 +1,4 @@
+
+db.url=jdbc:mysql://localhost:3306/smart_campus_parking
+db.username=root
+db.password=YOUR_PASSWORD_HERE

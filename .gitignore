@@ -1,0 +1,8 @@
+
+*.class
+*.log
+.env
+.vscode/
+target/
+bin/
+db.properties
